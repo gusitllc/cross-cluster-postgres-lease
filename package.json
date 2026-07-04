@@ -1,0 +1,12 @@
+{
+  "name": "cross-cluster-postgres-lease",
+  "version": "1.0.0",
+  "description": "Defensive-publication reference implementation of a cross-cluster Postgres lease for non-flapping active/standby fleet-home gating.",
+  "type": "commonjs",
+  "license": "AGPL-3.0-or-later",
+  "author": "Gustavo Assuncao, PhD (Gus IT LLC)",
+  "private": false,
+  "scripts": {
+    "selfcheck": "node src/example.js"
+  }
+}

@@ -1,0 +1,10 @@
+Cross-Cluster Postgres Lease for Non-Flapping Active/Standby Fleet-Home Gating
+Copyright (c) 2026 Gus IT LLC (Florida, USA)
+
+This software is dual-licensed under:
+  (1) the GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later) — see LICENSE; or
+  (2) a commercial license available from Gus IT LLC — see COMMERCIAL-LICENSE.md (contact gus@gusit.de).
+
+This repository accompanies a defensive technical publication released to establish
+public prior art. The disclosed technique is freely practiceable; the licenses above
+govern this source code and its derivatives.

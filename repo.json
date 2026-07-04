@@ -1,0 +1,13 @@
+{
+  "name": "cross-cluster-postgres-lease",
+  "description": "Defensive publication: gate a worker replicated across disjoint clusters onto one active claimer via a shared-database lease whose single-statement compare-and-set encodes claim and non-flapping auto-failover",
+  "topics": [
+    "defensive-publication",
+    "prior-art",
+    "distributed-systems",
+    "orchestration",
+    "leader-election"
+  ],
+  "visibility": "public",
+  "homepage": ""
+}

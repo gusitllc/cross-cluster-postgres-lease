@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you reference this defensive publication, please cite it as below."
+title: "Cross-Cluster Postgres Lease for Non-Flapping Active/Standby Fleet-Home Gating"
+abstract: >-
+  Defensive publication: gate a worker replicated across disjoint clusters onto one active claimer via a shared-database lease whose single-statement compare-and-set encodes claim and non-flapping auto-failover. Published 2026-06-26 to establish dated public prior art.
+type: report
+authors:
+  - family-names: "Assuncao"
+    given-names: "Gustavo"
+    affiliation: "Gus IT LLC (Florida, USA)"
+version: "1.0"
+date-released: "2026-06-26"
+license: AGPL-3.0-or-later
+keywords:
+  - defensive-publication
+  - prior-art
+  - distributed-systems
+  - orchestration
+  - leader-election
+repository-code: "https://github.com/gusitllc/cross-cluster-postgres-lease"
